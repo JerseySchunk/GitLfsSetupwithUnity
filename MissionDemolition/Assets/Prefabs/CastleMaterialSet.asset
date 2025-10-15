@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d24dff242783cc4bac4dba24438b7a3, type: 3}
+  m_Name: CastleMaterialSet
+  m_EditorClassIdentifier: 
+  entries:
+  - kind: 0
+    virtualMassKg: 5
+    physicsMaterial: {fileID: 13400000, guid: 34fa3a8ca4ade5044adc9b0b82f29a83, type: 2}
+    hitPoints: 6
+    minImpactSpeed: 1
+    damageScale: 0.08
+    projectileDrainScale: 10
+    breakOnAnyHit: 0
+    passThroughOnBreak: 1
+  - kind: 1
+    virtualMassKg: 9
+    physicsMaterial: {fileID: 13400000, guid: 5550d1c55a2ff5841958028fa3011646, type: 2}
+    hitPoints: 8
+    minImpactSpeed: 1.5
+    damageScale: 0.05
+    projectileDrainScale: 7
+    breakOnAnyHit: 0
+    passThroughOnBreak: 1
+  - kind: 3
+    virtualMassKg: 10
+    physicsMaterial: {fileID: 13400000, guid: 5cd1582e55dfd56418532d3ad230b3cd, type: 2}
+    hitPoints: 10
+    minImpactSpeed: 1.5
+    damageScale: 0.02
+    projectileDrainScale: 4
+    breakOnAnyHit: 0
+    passThroughOnBreak: 1
+  - kind: 2
+    virtualMassKg: 11
+    physicsMaterial: {fileID: 13400000, guid: 288642738faa41d4481505ac203a6f55, type: 2}
+    hitPoints: 15
+    minImpactSpeed: 1.5
+    damageScale: 0.02
+    projectileDrainScale: 3
+    breakOnAnyHit: 0
+    passThroughOnBreak: 0
